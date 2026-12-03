@@ -1,0 +1,12 @@
+# 依赖（仅本地开发/截图测试用，非站点运行依赖）
+node_modules/
+
+# 项目内部数据与工具产物（不公开）
+.workbuddy/
+folder-transfer/
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

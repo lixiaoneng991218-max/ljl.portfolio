@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html data-page-node-id="1wZiOo8YfyazDMho9Ji1W8" lang="zh-CN"><head data-page-node-id="2N5CZimJCRqxDOj3sAv1Ky">
+<meta data-page-node-id="50oABHxcJ3Bf6dIiNc846i" charset="UTF-8">
+<meta data-page-node-id="FaKgQSF3I1xZEJEDiUZRnW" name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-page-node-id="qfKQPdbEXtBllBhLPHcJgV" data-pnid-children="gr5NqVB3MQGLt0ThLHr6fs">Portfolio — 李嘉琳 / JIALIN LI</title>
+<link data-page-node-id="Q4ceiGyEmhUAD2El3LZgeN" rel="preconnect" href="https://fonts.googleapis.com">
+<link data-page-node-id="vg9WOQeldNRuGp4Bh8VS1t" rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link data-page-node-id="GS4F48GALrKReYvlG3wcnC" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Italiana&amp;family=Noto+Sans+SC:wght@400;500&amp;display=swap" rel="stylesheet">
+<style data-page-node-id="5WVjIPVJRaBSbjUq4ZAfHe" data-pnid-children="mcvPSUdLxoP2WbvhtRe6xw">
+  :root{
+    --warm-white:#F8F5F1;
+    --light-rose:#F0C5CC;
+    --rose-pink:#DFA0AE;
+    --deep-rose:#BC7889;
+    --ink:#242124;
+    --ink-soft:rgba(36,33,36,0.62);
+    --ink-faint:rgba(36,33,36,0.4);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{height:100%;}
+  body{
+    background:#faf7f8;
+    color:var(--ink);
+    font-family:"Helvetica Neue",Helvetica,Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    min-height:100vh;
+  }
+
+  /* ---------- 主视觉：大标题 ---------- */
+  .hero{
+    text-align:center;
+    padding:0 48px;
+  }
+  .hero .tagline{
+    font-size:11px;letter-spacing:.34em;text-transform:uppercase;
+    color:var(--ink-soft);margin-bottom:20px;
+  }
+  .hero h1{
+    font-family:"Didot","Playfair Display","Bodoni MT","Times New Roman",serif;
+    font-weight:500;
+    font-size:clamp(72px,12vw,168px);
+    line-height:.95;
+    letter-spacing:-.01em;
+    color:var(--ink);
+  }
+  .hero h1 .period{color:var(--deep-rose);}
+  .hero h1 .f{
+    color:var(--deep-rose);
+    font-style:italic;
+  }
+  .hero .sub{
+    display:flex;justify-content:center;gap:42px;align-items:center;
+    margin-top:26px;
+    font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--ink-soft);
+  }
+  .hero .sub .sep{width:5px;height:5px;border-radius:50%;background:var(--rose-pink);}
+  .hero .sub .cn{
+    font-family:"PingFang SC","Microsoft YaHei",serif;
+    letter-spacing:.5em;color:var(--ink);
+  }
+
+  /* ============ 双文件夹板块（迁移自 Codex 版，作用域隔离） ============ */
+  /* Codex 版设计令牌，限定在 .folder-stage 作用域，避免覆盖全局变量 */
+  .folder-stage{
+    --cream:#f4f0e9;
+    --ink2:#211d1e;
+    --rose:#dca5ad;
+    --rose-light:#efcbd0;
+    --rose-deep:#b86e7d;
+    --line:rgba(33,29,30,.18);
+    --ease:cubic-bezier(.22,1,.36,1);
+  }
+  .folder-stage{position:relative;z-index:2;display:flex;justify-content:center;gap:clamp(20px,5vw,80px);max-width:1050px;margin:clamp(76px,8vw,120px) auto 0;font-family:"DM Sans","Noto Sans SC",sans-serif}
+  .folder-stage *,.folder-stage *:before,.folder-stage *:after{box-sizing:border-box}
+  .folder-stage .folder{color:inherit;font:inherit}
+  .folder-stage .folder{position:relative;width:min(39vw,470px);height:min(25vw,300px);padding:0;border:0;background:transparent;text-align:left;cursor:pointer;transition:transform .55s var(--ease),filter .55s var(--ease),opacity .55s var(--ease);transform-origin:center bottom;perspective:900px}
+  .folder-stage:has(.folder:hover) .folder:not(:hover){transform:scale(.88) translateY(12px);filter:saturate(.7);opacity:.64}
+  .folder-stage .folder:hover{transform:scale(1.1) translateY(-12px);z-index:3}
+  .folder-stage .folder:focus-visible{outline:2px solid var(--ink2);outline-offset:12px}
+  .folder-stage .folder-back,.folder-stage .folder-front{position:absolute;inset:0;border-radius:5px 5px 14px 14px}
+  .folder-stage .folder-back{top:0;height:90%;background:var(--rose);clip-path:polygon(0 12%,32% 12%,37% 0,71% 0,76% 12%,100% 12%,100% 100%,0 100%)}
+  .folder-stage .tab{position:absolute;top:5.5%;left:39%;font-size:9px;letter-spacing:.15em}
+  .folder-stage .folder-front{top:30%;height:70%;padding:28px 30px;background:linear-gradient(125deg,var(--rose-light),#e1aeb6);box-shadow:0 25px 55px rgba(76,42,49,.16);transition:transform .5s var(--ease);transform-origin:bottom}
+  .folder-stage .folder:hover .folder-front{transform:rotateX(-9deg) translateY(7px)}
+  .folder-stage .paper{position:absolute;left:8%;top:20%;width:84%;height:57%;padding:15px 18px;background:#f8f4ec;border:1px solid rgba(33,29,30,.15);transform:rotate(-2deg);transition:transform .55s var(--ease);font:12px Italiana,serif}
+  .folder-stage .paper b{float:right;font:22px Italiana}
+  .folder-stage .paper--two{left:12%;width:76%;transform:rotate(3deg);background:#ead9d8}
+  .folder-stage .folder:hover .paper--one{transform:translateY(-28px) rotate(-4deg)}
+  .folder-stage .folder:hover .paper--two{transform:translateY(-16px) rotate(4deg)}
+  .folder-stage .paper--grid{background-color:#efe9df;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:20px 20px}
+  .folder-stage .paper--poster{background:var(--ink2);color:var(--cream);font:18px Italiana,serif;letter-spacing:.05em;text-align:right}
+  .folder-stage .paper--poster b{float:none;font:18px Italiana,serif;line-height:1.2}
+  .folder-stage .folder-index{font-size:10px;letter-spacing:.15em}
+  .folder-stage .folder-title{position:absolute;left:30px;bottom:25px;font-family:Italiana,serif;font-size:clamp(35px,4.3vw,64px);line-height:.82;letter-spacing:-.04em}
+  .folder-stage .folder-title i{font-weight:400;color:var(--rose-deep)}
+  .folder-stage .folder-cn{position:absolute;right:30px;bottom:25px;font-size:14px;letter-spacing:.2em}
+  .folder-stage .folder-arrow{position:absolute;right:27px;top:23px;font-size:22px;transition:transform .3s}
+  .folder-stage .folder:hover .folder-arrow{transform:translate(5px,-5px)}
+  .folder-stage .folder--works .folder-back{background:#c98491}
+  .folder-stage .folder--works .folder-front{background:linear-gradient(125deg,#e5b4bc,#d797a3)}
+  .folder-stage .folder--works .folder-title i{color:#8f4958}
+
+  @media(max-width:760px){
+    .folder-stage{display:grid;grid-template-columns:1fr;margin:60px auto 50px;gap:40px;padding:0 24px}
+    .folder-stage .folder{width:100%;height:58vw;max-height:290px}
+    .folder-stage:has(.folder:hover) .folder:not(:hover){transform:none;opacity:1;filter:none}
+    .folder-stage .folder:hover{transform:translateY(-5px)}
+    .folder-stage .folder-title{font-size:12vw}
+  }
+
+  @media(prefers-reduced-motion:reduce){
+    .folder-stage .folder,.folder-stage .folder-front,.folder-stage .paper,.folder-stage .folder-arrow{animation-duration:.01ms!important;transition-duration:.01ms!important}
+  }
+
+  /* ---------- 内页视图 ---------- */
+  .view{
+    position:fixed;inset:0;background:#faf7f8;
+    transform:translateY(100%);
+    transition:transform .6s cubic-bezier(.22,1,.36,1);
+    z-index:50;
+    overflow-y:auto;
+    display:flex;flex-direction:column;
+  }
+  .view.open{transform:translateY(0);}
+  .view .v-top{
+    display:flex;justify-content:space-between;align-items:center;
+    padding:26px 48px;
+    font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--ink-soft);
+  }
+  .view .v-top .back{
+    cursor:pointer;color:var(--ink);font-weight:600;
+    display:flex;align-items:center;gap:10px;
+  }
+  .view .v-top .back .a{transition:transform .3s ease;}
+  .view .v-top .back:hover .a{transform:translateX(-5px);}
+  .view .v-title{
+    text-align:center;padding:40px 48px 30px;
+  }
+  .view .v-title h2{
+    font-family:"Didot","Playfair Display",serif;font-weight:500;
+    font-size:clamp(44px,7vw,88px);line-height:1;color:var(--ink);
+  }
+  .view .v-title h2 em{font-style:italic;color:var(--deep-rose);}
+  .view .v-title p{
+    margin-top:18px;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-soft);
+  }
+  /* 项目网格 */
+  .grid{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:26px;
+    padding:20px 48px 80px;max-width:1240px;margin:0 auto;width:100%;
+  }
+  .card{
+    background:#fff;border-radius:16px;overflow:hidden;
+    box-shadow:0 10px 30px -16px rgba(36,33,36,.18);
+    cursor:pointer;transition:transform .4s cubic-bezier(.22,1,.36,1), box-shadow .4s ease;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:0 24px 44px -20px rgba(188,120,137,.5);}
+  .card .img{
+    height:190px;background:linear-gradient(150deg,var(--light-rose),var(--rose-pink));
+    position:relative;overflow:hidden;
+  }
+  .card:nth-child(2) .img{background:linear-gradient(150deg,var(--rose-pink),var(--deep-rose));}
+  .card:nth-child(3) .img{background:linear-gradient(150deg,#f3dedf,var(--light-rose));}
+  .card .img .num{
+    position:absolute;top:14px;left:16px;font-size:11px;letter-spacing:.2em;color:#fff;
+    background:rgba(36,33,36,.25);padding:4px 8px;border-radius:20px;
+  }
+  .card .body{padding:20px 22px 22px;}
+  .card .body h3{
+    font-family:"Didot","Playfair Display",serif;font-weight:500;font-size:20px;color:var(--ink);
+  }
+  .card .body h3 em{font-style:italic;color:var(--deep-rose);}
+  .card .body p{
+    margin-top:8px;font-size:12px;line-height:1.7;color:var(--ink-soft);letter-spacing:.02em;
+  }
+  .card .body .tag{
+    margin-top:14px;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--deep-rose);
+  }
+
+  /* ============ Case Studies 档案拼贴选择页 ============ */
+  .cases-page{
+    width:100%;
+    padding:0 48px 36px;
+    display:flex;flex-direction:column;align-items:center;
+    flex:1 1 auto;
+    min-height:0;
+  }
+  .cases-page .cp-title{
+    text-align:center;
+    padding:clamp(24px,3vw,40px) 0 clamp(18px,2.4vw,28px);
+  }
+  .cases-page .cp-title h2{
+    font-family:"Didot","Playfair Display","Bodoni MT",serif;
+    font-weight:500;
+    font-size:clamp(40px,6vw,72px);
+    line-height:1;
+    letter-spacing:-.01em;
+    color:var(--ink);
+  }
+  .cases-page .cp-title h2 .cp-dot{color:var(--deep-rose);}
+  .cases-page .cp-title-cn{
+    margin-top:18px;
+    font-family:"Didot","Playfair Display","Bodoni MT",serif;
+    font-weight:500;
+    font-size:clamp(40px,6vw,72px);
+    line-height:1;
+    letter-spacing:.06em;
+    color:var(--ink);
+  }
+
+  .cp-stage{
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:clamp(40px,6vw,110px);
+    width:100%;
+    max-width:1100px;
+    flex:1 1 auto;
+    min-height:0;
+  }
+
+  /* 单份档案容器 */
+  .cp-archive{
+    position:relative;
+    width:clamp(280px,30vw,400px);
+    height:clamp(360px, min(52vw, 57vh), 540px);
+    cursor:pointer;
+    transition:transform .55s cubic-bezier(.2,.8,.2,1);
+    transform-origin:center center;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .cp-stage:has(.cp-archive:hover) .cp-archive:not(:hover){
+    transform:scale(.96);
+  }
+  .cp-archive:hover{
+    transform:scale(1.06) translateY(-10px);
+    z-index:5;
+  }
+  .cp-archive:focus-visible{
+    outline:2px solid var(--ink);
+    outline-offset:10px;
+  }
+
+  /* 底层纸张 */
+  .cp-archive .cp-layer{
+    position:absolute;
+    border-radius:4px;
+    transition:transform .55s cubic-bezier(.2,.8,.2,1);
+  }
+  .cp-archive .cp-base-1{
+    width:78%;height:80%;
+    left:10%;top:6%;
+    transform:rotate(-4deg);
+    z-index:1;
+  }
+  .cp-archive .cp-base-2{
+    width:72%;height:74%;
+    right:6%;top:10%;
+    transform:rotate(3.5deg);
+    z-index:2;
+  }
+  .cp-archive .cp-base-3{
+    width:66%;height:68%;
+    left:16%;top:14%;
+    transform:rotate(-1.5deg);
+    z-index:3;
+  }
+  /* 网格纸纹理 */
+  .cp-archive .cp-base-grid{
+    background-image:linear-gradient(rgba(41,62,80,.16) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(41,62,80,.16) 1px,transparent 1px);
+    background-size:16px 16px;
+  }
+
+  /* 主封面纸张 */
+  .cp-archive .cp-cover{
+    position:absolute;
+    width:74%;height:88%;
+    left:13%;top:2%;
+    background:#F5F3EB;
+    border-radius:3px;
+    box-shadow:0 18px 40px -18px rgba(36,33,36,.28);
+    z-index:4;
+    padding:0;
+    transition:transform .55s cubic-bezier(.2,.8,.2,1);
+  }
+  .cp-cover-inner{
+    position:absolute;inset:0;
+    padding:30px 26px 22px;
+    display:flex;flex-direction:column;
+    overflow:hidden;
+  }
+  /* 打孔 */
+  .cp-holes{
+    position:absolute;left:14px;top:16px;bottom:16px;
+    width:10px;
+    display:flex;flex-direction:column;justify-content:space-between;
+    align-items:center;
+    gap:4px;
+  }
+  .cp-holes i{
+    width:9px;height:9px;border-radius:50%;
+    background:#cfc8bd;
+    box-shadow:inset 0 1px 1px rgba(0,0,0,.15);
+    flex:0 0 auto;
+  }
+  .cp-cover-inner .cp-no{
+    font-size:10px;letter-spacing:.28em;font-weight:600;
+    margin-left:22px;
+  }
+  .cp-cover-inner .cp-h-title{
+    font-family:"Didot","Playfair Display","Bodoni MT",serif;
+    font-weight:500;
+    font-size:clamp(24px,2.8vw,32px);
+    line-height:1.05;
+    letter-spacing:-.01em;
+    margin-left:22px;margin-top:16px;
+    height:66px;
+    display:flex;flex-direction:column;justify-content:flex-start;
+    overflow:visible;
+  }
+  .cp-cover-inner .cp-h-title i{font-style:italic;}
+  .cp-cover-inner .cp-h-cn{
+    font-size:12px;letter-spacing:.12em;
+    margin-left:22px;margin-top:12px;
+    font-weight:500;
+  }
+  .cp-cover-inner .cp-divider{
+    width:calc(100% - 44px);
+    height:1px;
+    margin:16px 22px 14px;
+    background:rgba(36,33,36,.18);
+  }
+  .cp-cover-inner .cp-metrics{
+    margin-left:22px;
+    display:flex;flex-direction:column;gap:14px;
+  }
+  .cp-cover-inner .cp-metric .val{
+    font-family:"Didot","Playfair Display",serif;
+    font-size:clamp(26px,3vw,38px);
+    line-height:1;
+  }
+  .cp-cover-inner .cp-metric .lbl{
+    font-size:11px;letter-spacing:.12em;
+    margin-top:4px;
+  }
+  .cp-cover-inner .cp-time{
+    margin-top:auto;
+    margin-left:22px;
+    font-size:11px;letter-spacing:.14em;
+    align-self:flex-start;
+    margin-bottom:16px;
+  }
+
+  /* 回形针 */
+  .cp-clip{
+    position:absolute;
+    top:-42px;left:13%;
+    width:56px;height:110px;
+    z-index:8;
+    pointer-events:none;
+    transition:transform .55s cubic-bezier(.2,.8,.2,1);
+  }
+  .cp-clip img{width:100%;height:100%;display:block;object-fit:contain;}
+
+  /* 营销漏斗便签（改为图标+文案列表） */
+  .cp-note{
+    position:absolute;
+    width:44%;height:34%;
+    right:1%;bottom:8%;
+    z-index:6;
+    border-radius:3px;
+    padding:14px 16px;
+    display:flex;flex-direction:column;
+    justify-content:center;
+    box-shadow:0 10px 24px -12px rgba(36,33,36,.3);
+    transition:transform .55s cubic-bezier(.2,.8,.2,1);
+  }
+  .cp-note-items{
+    display:flex;flex-direction:column;gap:12px;
+    align-items:center;
+  }
+  .cp-note-item{
+    display:flex;align-items:center;gap:10px;
+    font-size:14px;letter-spacing:.04em;font-weight:500;
+  }
+  .cp-note-item .ni-ico{
+    width:26px;height:26px;flex:0 0 auto;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .cp-note-item .ni-ico svg{
+    width:24px;height:24px;display:block;
+  }
+
+  /* 宝丽来照片 */
+  .cp-photo{
+    position:absolute;
+    width:44%;height:34%;
+    right:1%;bottom:8%;
+    z-index:6;
+    background:#fff;
+    padding:10px 10px 30px;
+    box-shadow:0 12px 26px -12px rgba(36,33,36,.35);
+    transition:transform .55s cubic-bezier(.2,.8,.2,1);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .cp-photo .cp-photo-inner{
+    width:100%;height:100%;
+    display:flex;align-items:center;justify-content:center;
+    font-size:11px;letter-spacing:.16em;text-align:center;line-height:1.6;
+  }
+
+  /* 色卡 */
+  .cp-swatches{
+    display:flex;gap:10px;
+    margin-left:22px;margin-top:12px;
+  }
+  .cp-swatches i{
+    width:26px;height:26px;border-radius:2px;
+    box-shadow:0 2px 6px -2px rgba(36,33,36,.25);
+  }
+  .cp-cover-inner .cp-slogan{
+    font-family:"Didot","Playfair Display",serif;
+    font-style:italic;
+    font-size:15px;letter-spacing:.06em;
+    margin-left:22px;margin-top:14px;
+    line-height:1.3;
+  }
+
+  /* 悬停展开动画：各图层 */
+  .cp-archive:hover .cp-base-1{transform:rotate(-8deg) translate(-16px,-10px);}
+  .cp-archive:hover .cp-base-2{transform:rotate(8deg) translate(14px,-8px);}
+  .cp-archive:hover .cp-base-3{transform:rotate(-3deg) translate(-6px,6px);}
+  .cp-archive:hover .cp-cover{transform:rotate(-1deg) translateY(-2px);}
+  .cp-archive:hover .cp-note{transform:rotate(8deg) translate(10px,-8px);}
+  .cp-archive:hover .cp-photo{transform:rotate(9deg) translate(12px,-8px);}
+  .cp-archive:hover .cp-clip{transform:translateY(-2px);}
+
+  /* 左侧主题（蓝） */
+  .cp-archive[data-theme="blue"] .cp-base-1{background-color:#BFD3E6;}
+  .cp-archive[data-theme="blue"] .cp-base-2{background-color:#E5EDF4;}
+  .cp-archive[data-theme="blue"] .cp-base-3{background-color:#8DAEC9;}
+  .cp-archive[data-theme="blue"] .cp-note{background:#BFD3E6;}
+  .cp-archive[data-theme="blue"] .cp-h-title,
+  .cp-archive[data-theme="blue"] .cp-metric .val{color:#293E50;}
+  .cp-archive[data-theme="blue"] .cp-h-cn,
+  .cp-archive[data-theme="blue"] .cp-note-item{color:#293E50;}
+  .cp-archive[data-theme="blue"] .cp-no{color:#5b7690;}
+
+  /* 右侧主题（粉） */
+  .cp-archive[data-theme="pink"] .cp-base-1{background-color:#E8BDC8;}
+  .cp-archive[data-theme="pink"] .cp-base-2{background-color:#F4E3E6;}
+  .cp-archive[data-theme="pink"] .cp-base-3{background-color:#CD96A6;}
+  .cp-archive[data-theme="pink"] .cp-note{background:#E8BDC8;}
+  .cp-archive[data-theme="pink"] .cp-h-title{color:#60434D;}
+  .cp-archive[data-theme="pink"] .cp-metric .val{color:#CD96A6;font-size:clamp(30px,3.4vw,44px);}
+  .cp-archive[data-theme="pink"] .cp-h-cn,
+  .cp-archive[data-theme="pink"] .cp-note-item{color:#60434D;}
+  .cp-archive[data-theme="pink"] .cp-no{color:#8f6b77;}
+  .cp-archive[data-theme="pink"] .cp-photo-inner{
+    background:repeating-linear-gradient(45deg,#F4E3E6,#F4E3E6 8px,#E8BDC8 8px,#E8BDC8 16px);
+    color:#60434D;
+  }
+
+  /* 点击提示 */
+  .cp-hint{
+    margin-top:auto;
+    padding-top:clamp(10px,1.6vw,22px);
+    font-size:11px;letter-spacing:.26em;text-transform:uppercase;
+    color:var(--ink-soft);
+  }
+
+  @media(max-width:860px){
+    .grid{grid-template-columns:1fr 1fr;}
+    .hero h1{font-size:64px;}
+    .cp-stage{flex-direction:column;align-items:center;gap:70px;}
+    .cp-archive{width:min(320px,80vw);height:min(470px,120vw);}
+    .cp-note{width:44%;height:32%;bottom:10%;}
+    .cp-photo{width:42%;height:30%;bottom:10%;}
+    .cp-title p{letter-spacing:.18em;}
+  }
+</style>
+</head>
+<body data-page-node-id="AdYaEDLuuRBx6hjr96JGr7">
+
+  <!-- 主视觉标题 -->
+  <section data-page-node-id="QmyvLFpktQtkMisDgUh8Eu" class="hero">
+    <div data-page-node-id="fDQz9PJAzV4ITizteiLf5i" class="tagline">MARKETING · Growth · CONTENT · CREATIVE</div>
+    <h1 data-page-node-id="DXGSGQquxIhv1bkCjjN6jh">Port<span data-page-node-id="oUcDRJNYC4PgBSiAe7kHQY" class="f">f</span>olio<span data-page-node-id="jb3Jh24WUvwo52fnc9OZFr" class="period">.</span></h1>
+    <div data-page-node-id="bPLga04u9TI8jpByx9V6bP" class="sub">
+      <span data-page-node-id="wGtzk7Tp5s3FPAn8qx1BVi" class="cn">李嘉琳个人作品集</span>
+      <span data-page-node-id="UjA8TxMFDseJ6QAJkzIFe7" class="sep"></span>
+      <span data-page-node-id="xxlBknA6Oiqk9HIxgEhR2w">Personal Portfolio</span>
+    </div>
+  </section>
+
+  <!-- 双文件夹板块（迁移自 Codex 版） -->
+  <div data-page-node-id="7NKqkO3HrnB1KsVIuWHexy" class="folder-stage" aria-label="作品集栏目">
+    <button data-page-node-id="yHlBetCGgxZrpFgOJum2cn" class="folder folder--case" data-target="cases" aria-label="打开项目案例">
+      <span data-page-node-id="4Xt627A7ndfFpeTP7xfrTn" class="folder-back"><span data-page-node-id="tyMp2wPcpoTo6C7aSBhELu" class="tab">01 / CASE STUDIES</span></span>
+      <span data-page-node-id="N8d5AqL0MXAymtsEacy4jH" class="paper paper--one"></span>
+      <span data-page-node-id="XbCeyTo8Ma67vNzziTnI96" class="paper paper--two"><i data-page-node-id="PvTKsv4ysBIm0skAqgzs7q">Growth&amp;Strategy</i></span>
+      <span data-page-node-id="57cZ675YT4n2rVNrE9rNBz" class="folder-front">
+        <span data-page-node-id="dVbkurAq9hlqHTYwkH9ZOD" class="folder-index">01</span>
+        <span data-page-node-id="yRWz0TQ1SWEDu4wi2etfDE" class="folder-title">Case<br data-page-node-id="YzuwKTnFcVtTWiULQM6P4m"><i data-page-node-id="3LojdRXi74NvftOrzyMVGC">Studies</i></span>
+        <span data-page-node-id="RpiwUVAr6YxKxVTG6fAz1t" class="folder-cn">项目案例</span>
+        <span data-page-node-id="gPsHNhKf2MYhlmw0oC7GO9" class="folder-arrow">↗</span>
+      </span>
+    </button>
+
+    <button data-page-node-id="6K2omTj8n8equBjoGul2LM" class="folder folder--works" data-target="works" aria-label="打开视觉作品">
+      <span data-page-node-id="Ej82LvetqlkdHQxVpmlUxB" class="folder-back"><span data-page-node-id="iyuD16xQx929r9u60PFkwh" class="tab">02 / DESIGN &amp; EDITING</span></span>
+      <span data-page-node-id="XYDxBIkDZJtZUrjLJU9les" class="paper paper--one paper--grid"></span>
+      <span data-page-node-id="GnNvDqSRaMQvcGNonccCGD" class="paper paper--two paper--poster"><b data-page-node-id="2EAiFyB40VjUBoqlMMbLfp">Make It Visible</b></span>
+      <span data-page-node-id="jiNRV0DNshvGS2jcMfN5s6" class="folder-front">
+        <span data-page-node-id="Dvx4L8Alo2VsL9Au1fAHIg" class="folder-index">02</span>
+        <span data-page-node-id="sSAqDoFvbQ7Uc9jBNQf4kI" class="folder-title">Design<br data-page-node-id="7GKh7mP3DEzrTrA28eG4Nv"><i data-page-node-id="84eSbxNqRNeykD0zvd5nZn">&amp;Editing</i></span>
+        <span data-page-node-id="XF1CJRXiphTVN2Tt01T4gE" class="folder-cn">作品集</span>
+        <span data-page-node-id="GyCElJyclbNxdcSESVqi2r" class="folder-arrow">↗</span>
+      </span>
+    </button>
+  </div>
+
+  <!-- 内页视图 -->
+  <div data-page-node-id="zZa4t8PPOfeTVIGLXiirzA" class="view" id="view">
+    <div data-page-node-id="lGarf8dcquZSGQQfGuya0m" class="v-top">
+      <div data-page-node-id="AKCw3eAmz15zxksOx8wUup" class="back" id="backBtn"><span data-page-node-id="SRSWAGEVZKA8JLRP3CDffR" class="a">←</span>返回首页 Home page</div>
+      <span data-page-node-id="Ur5fWtu3TUU7Kx7rRbQtmX">JIALIN LI / 李嘉琳</span>
+    </div>
+    <div data-page-node-id="d25wJZClx3ZcXuHCfqNVRH" class="v-title" id="vTitle"></div>
+    <div data-page-node-id="EqW5R9Lavs8ewRM10lSZ4v" class="grid" id="grid"></div>
+  </div>
+
+<script data-page-node-id="UjYd6r6pLDzXDLpOIExfIt" data-pnid-children="p1FF0tq2kKVFuk9qoo6RKf">
+  const data = [
+    {
+      em: "Studies",
+      cn: "项目案例",
+      desc: "STRATEGY & GROWTH — CASE STUDIES",
+      items: [
+        {n:"01", t:"Brand <em>Strategy</em>", d:"为新兴消费品牌制定全链路品牌定位与增长策略，从市场洞察到落地执行。", tag:"Strategy"},
+        {n:"02", t:"Campaign <em>Launch</em>", d:"整合营销战役策划与执行，覆盖社媒、内容与线下活动，驱动声量与转化。", tag:"Marketing"},
+        {n:"03", t:"Content <em>System</em>", d:"搭建可持续的内容生态，让每一篇内容都服务于品牌长期价值。", tag:"Content"},
+        {n:"04", t:"Growth <em>Engine</em>", d:"数据驱动的增长实验与迭代，持续优化获客成本与用户生命周期价值。", tag:"Growth"},
+        {n:"05", t:"Community <em>Ops</em>", d:"社群运营与用户关系经营，把流量沉淀为有粘性的品牌资产。", tag:"Community"},
+        {n:"06", t:"Market <em>Insight</em>", d:"行业研究与消费者洞察，为关键决策提供可落地的判断依据。", tag:"Research"},
+      ]
+    },
+    {
+      em: "Works",
+      cn: "视觉作品",
+      desc: "DESIGN & CONTENT — SELECTED WORKS",
+      items: [
+        {n:"01", t:"Editorial <em>Design</em>", d:"杂志式排版与版式设计，在克制与张力之间建立视觉秩序。", tag:"Design"},
+        {n:"02", t:"Brand <em>Identity</em>", d:"品牌视觉识别系统，从标志到应用场景的完整延展。", tag:"Branding"},
+        {n:"03", t:"Social <em>Visuals</em>", d:"社交平台视觉内容，快速、有趣、又保持品牌调性统一。", tag:"Social"},
+        {n:"04", t:"Motion <em>Graphics</em>", d:"动态视觉与动效设计，让静态画面拥有叙事节奏。", tag:"Motion"},
+        {n:"05", t:"Art <em>Direction</em>", d:"视觉方向把控与美术指导，统一多元内容的审美语言。", tag:"Art Direction"},
+        {n:"06", t:"Photography <em>Set</em>", d:"静物与场景摄影，用光线与构图传递情绪与质感。", tag:"Photography"},
+      ]
+    }
+  ];
+
+  const view = document.getElementById('view');
+  const vTitle = document.getElementById('vTitle');
+  const grid = document.getElementById('grid');
+  const backBtn = document.getElementById('backBtn');
+
+  function openView(i){
+    const d = data[i];
+    vTitle.style.display = '';
+    vTitle.innerHTML = '<h2>Case <em>'+d.em+'</em></h2><p>'+d.desc+'</p>';
+    grid.className = 'grid';
+    grid.innerHTML = d.items.map(it =>
+      '<div class="card">'+
+        '<div class="img"><span class="num">'+it.n+'</span></div>'+
+        '<div class="body"><h3>'+it.t+'</h3><p>'+it.d+'</p><div class="tag">'+it.tag+'</div></div>'+
+      '</div>'
+    ).join('');
+    view.classList.add('open');
+  }
+  backBtn.addEventListener('click', () => {
+    view.classList.remove('open');
+    if (location.hash === '#cases') history.replaceState(null, '', location.pathname);
+  });
+
+  /* ===== Case Studies 档案拼贴选择页 ===== */
+  const clipImg = '<img src="clip.png" alt="回形针">';
+
+  function renderCasesPage(){
+    vTitle.innerHTML = '';
+    vTitle.style.display = 'none';
+    grid.className = 'cases-page';
+    grid.innerHTML = `
+      <div class="cp-title">
+        <h2>Case Studies<span class="cp-dot">.</span></h2>
+        <div class="cp-title-cn">项目案例</div>
+      </div>
+      <div class="cp-stage">
+        <!-- 左侧：B2B Marketing -->
+        <div class="cp-archive" data-theme="blue" data-project="project-01" tabindex="0" role="link" aria-label="项目一：内容运营与获客增长">
+          <span class="cp-clip">${clipImg}</span>
+          <div class="cp-layer cp-base-1"></div>
+          <div class="cp-layer cp-base-2 cp-base-grid"></div>
+          <div class="cp-layer cp-base-3"></div>
+          <div class="cp-cover">
+            <div class="cp-cover-inner">
+              <span class="cp-holes"><i></i><i></i><i></i><i></i><i></i></span>
+              <div class="cp-no">PROJECT 01</div>
+              <div class="cp-h-title">ToB业务<br><i>小红书从0到1</i></div>
+              <div class="cp-h-cn">内容运营与获客增长</div>
+              <div class="cp-divider"></div>
+              <div class="cp-metrics">
+                <div class="cp-metric"><div class="val">300+</div><div class="lbl">月均咨询进线</div></div>
+                <div class="cp-metric"><div class="val">100+</div><div class="lbl">月均有效线索</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="cp-note">
+            <div class="cp-note-items">
+              <div class="cp-note-item"><span class="ni-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3l4 4L8 20l-4 1 1-4L18 4z"/><path d="M15 5l4 4"/></svg></span>内容种草</div>
+              <div class="cp-note-item"><span class="ni-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-8 8H5l2-3a8 8 0 1 1 14-5z"/></svg></span>客户咨询</div>
+              <div class="cp-note-item"><span class="ni-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M7 15l3-4 3 2 5-7"/><path d="M15 6h3v3"/></svg></span>引流转化</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右侧：Brand Launch -->
+        <div class="cp-archive" data-theme="pink" data-project="project-02" tabindex="0" role="link" aria-label="项目二：彩妆品牌出海项目">
+          <span class="cp-clip">${clipImg}</span>
+          <div class="cp-layer cp-base-1"></div>
+          <div class="cp-layer cp-base-2 cp-base-grid"></div>
+          <div class="cp-layer cp-base-3"></div>
+          <div class="cp-cover">
+            <div class="cp-cover-inner">
+              <span class="cp-holes"><i></i><i></i><i></i><i></i><i></i></span>
+              <div class="cp-no">PROJECT 02</div>
+              <div class="cp-h-title">彩妆品牌<br><i>出海项目</i></div>
+              <div class="cp-h-cn">从产品开发到越南市场上线</div>
+              <div class="cp-divider"></div>
+              <div class="cp-metrics">
+                <div class="cp-metric"><div class="val">8款</div><div class="lbl">产品落地</div></div>
+                <div class="cp-metric"><div class="val">0→1</div><div class="lbl">品牌建设</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="cp-photo"><div class="cp-photo-inner">PRODUCT<br>IMAGE</div></div>
+        </div>
+      </div>
+      <div class="cp-hint">Select a project</div>
+    `;
+
+    // 点击进入项目详情页（case.html#project-01 / #project-02）
+    grid.querySelectorAll('.cp-archive').forEach(archive => {
+      const go = () => {
+        const pid = archive.dataset.project || 'project-01';
+        window.location.href = 'case.html#' + pid;
+      };
+      archive.addEventListener('click', go);
+      archive.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); }
+      });
+    });
+
+    view.classList.add('open');
+  }
+
+  function showToast(msg){
+    let t = document.getElementById('cpToast');
+    if(!t){
+      t = document.createElement('div');
+      t.id = 'cpToast';
+      t.style.cssText = 'position:fixed;left:50%;bottom:40px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:12px 22px;border-radius:30px;font-size:13px;letter-spacing:.04em;z-index:999;opacity:0;transition:all .35s ease;pointer-events:none;';
+      document.body.appendChild(t);
+    }
+    t.textContent = msg;
+    t.style.opacity = '1';
+    t.style.transform = 'translateX(-50%) translateY(0)';
+    clearTimeout(t._timer);
+    t._timer = setTimeout(() => {
+      t.style.opacity = '0';
+      t.style.transform = 'translateX(-50%) translateY(20px)';
+    }, 1800);
+  }
+
+  /* ===== 双文件夹点击跳转适配器（迁移自 Codex 版 folder-block.js） ===== */
+  // 悬停与开盖动效完全由 CSS :has() 驱动，这里只负责点击后的页面跳转。
+  window.navigateToPortfolioSection = target => {
+    if (target === 'cases') { renderCasesPage(); return; }
+    if (target === 'works')  { window.location.href = 'works.html'; return; }
+    // 兜底：平滑滚动到同页锚点
+    const dest = document.getElementById(target);
+    if (dest) dest.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+
+  document.querySelectorAll('.folder-stage [data-target]').forEach(folder => {
+    folder.addEventListener('click', () => {
+      window.navigateToPortfolioSection(folder.dataset.target);
+    });
+  });
+
+  /* ===== 支持从详情页返回时直达项目案例选择页（index.html#cases） ===== */
+  if (location.hash === '#cases') {
+    renderCasesPage();
+  }
+</script>
+
+
+</body></html>
