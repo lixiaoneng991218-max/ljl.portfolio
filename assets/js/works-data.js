@@ -54,12 +54,13 @@ window.WORKS_DATA = {
             },
             {
               type: "long",
-              cols: 2,
+              cols: 3,
               ratio: "3 / 4",
-              title: "微信公众号",
+              title: "微信公众号 / 营销落地页",
               items: [
                 { name: "2024 年灵活用工市场将有什么样的变化？", meta: "推文排版", long: true, src: "assets/img/works/newmedia/wechat-1.webp" },
-                { name: "为何名企都在用灵活用工", meta: "推文排版", long: true, src: "assets/img/works/newmedia/wechat-2.webp" }
+                { name: "为何名企都在用灵活用工", meta: "推文排版", long: true, src: "assets/img/works/newmedia/wechat-2.webp" },
+                { name: "小红书活动落地页", meta: "落地页", long: true, src: "assets/img/works/ad/landing-1.webp" }
               ]
             }
           ]
@@ -101,23 +102,7 @@ window.WORKS_DATA = {
           ]
         },
 
-        /* 03 广告创意设计 */
-        {
-          id: "ad",
-          blocks: [
-            {
-              type: "long",
-              cols: 3,
-              ratio: "3 / 4",
-              title: "营销落地页",
-              items: [
-                { name: "小红书活动落地页", long: true, src: "assets/img/works/ad/landing-1.webp" }
-              ]
-            }
-          ]
-        },
-
-        /* 04 电商视觉设计 */
+        /* 03 电商视觉设计 */
         {
           id: "ecom",
           blocks: [
@@ -183,10 +168,10 @@ window.WORKS_DATA = {
               title: "海外社媒视频",
               note: "部分视频由 TikTok 官方账号直接下载，受音频版权限制，个别视频可能没有声音。",
               items: [
-                { name: "社媒视频 01", ratio: "9/16", poster: "assets/img/works/video/social-1.jpg", video: "assets/video/works/social-1.mp4" },
-                { name: "社媒视频 02", ratio: "9/16", poster: "assets/img/works/video/social-2.jpg", video: "assets/video/works/social-2.mp4" },
-                { name: "社媒视频 03", ratio: "9/16", poster: "assets/img/works/video/social-3.jpg", video: "assets/video/works/social-3.mp4" },
-                { name: "混剪视频", ratio: "9/16", poster: "assets/img/works/video/social-4.jpg", video: "assets/video/works/social-4.mp4" }
+                { name: "社媒视频 01", ratio: "9/16", poster: "assets/img/works/video/social-1.webp", video: "assets/video/works/social-1.mp4" },
+                { name: "社媒视频 02", ratio: "9/16", poster: "assets/img/works/video/social-2.webp", video: "assets/video/works/social-2.mp4" },
+                { name: "社媒视频 03", ratio: "9/16", poster: "assets/img/works/video/social-3.webp", video: "assets/video/works/social-3.mp4" },
+                { name: "混剪视频", ratio: "9/16", poster: "assets/img/works/video/social-4.webp", video: "assets/video/works/social-4.mp4" }
               ]
             }
           ]
@@ -199,7 +184,7 @@ window.WORKS_DATA = {
               cols: 4,
               title: "直播投流视频",
               items: [
-                { name: "投流素材 01", ratio: "9/16", poster: "assets/img/works/video/live-1.jpg", video: "assets/video/works/live-1.mp4" }
+                { name: "投流素材 01", ratio: "9/16", poster: "assets/img/works/video/live-1.webp", video: "assets/video/works/live-1.mp4" }
               ]
             }
           ]
@@ -212,7 +197,7 @@ window.WORKS_DATA = {
               cols: 4,
               title: "剧情类视频",
               items: [
-                { name: "剧情短片 01", ratio: "9/16", poster: "assets/img/works/video/story-1.jpg", video: "assets/video/works/story-1.mp4" }
+                { name: "剧情短片 01", ratio: "9/16", poster: "assets/img/works/video/story-1.webp", video: "assets/video/works/story-1.mp4" }
               ]
             }
           ]
@@ -225,7 +210,7 @@ window.WORKS_DATA = {
               cols: 4,
               title: "知识科普类视频",
               items: [
-                { name: "科普视频 01", ratio: "9/16", poster: "assets/img/works/video/know-1.jpg", video: "assets/video/works/know-1.mp4" }
+                { name: "科普视频 01", ratio: "9/16", poster: "assets/img/works/video/know-1.webp", video: "assets/video/works/know-1.mp4" }
               ]
             }
           ]
@@ -238,7 +223,7 @@ window.WORKS_DATA = {
               cols: 4,
               title: "口播类视频",
               items: [
-                { name: "口播视频 01", ratio: "9/16", poster: "assets/img/works/video/oral-1.jpg", video: "assets/video/works/oral-1.mp4" }
+                { name: "口播视频 01", ratio: "9/16", poster: "assets/img/works/video/oral-1.webp", video: "assets/video/works/oral-1.mp4" }
               ]
             }
           ]

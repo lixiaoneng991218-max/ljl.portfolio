@@ -535,6 +535,11 @@
     elMain.addEventListener("load", sizeEqRows, true);
     window.addEventListener("scroll", function () {
       elTop.classList.toggle("is-stuck", window.scrollY > 4);
+      /* 分类导航滚出视口后隐藏指示线，避免顶部残留一条粉线 */
+      if (elLine) {
+        var tb = elTabs.getBoundingClientRect().bottom;
+        elLine.style.opacity = tb < elTop.offsetHeight + 6 ? "0" : "";
+      }
     }, { passive: true });
   }
 

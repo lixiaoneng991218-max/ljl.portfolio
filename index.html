@@ -105,11 +105,15 @@
   .folder-stage .folder--works .folder-title i{color:#8f4958}
 
   @media(max-width:760px){
-    .folder-stage{display:grid;grid-template-columns:1fr;margin:60px auto 50px;gap:40px;padding:0 24px}
+    .folder-stage{display:grid;grid-template-columns:1fr;width:100%;max-width:520px;margin:60px auto 50px;gap:40px;padding:0 24px}
     .folder-stage .folder{width:100%;height:58vw;max-height:290px}
     .folder-stage:has(.folder:hover) .folder:not(:hover){transform:none;opacity:1;filter:none}
     .folder-stage .folder:hover{transform:translateY(-5px)}
-    .folder-stage .folder-title{font-size:12vw}
+    .folder-stage .folder-title{font-size:clamp(26px,8.6vw,36px);left:24px;bottom:20px}
+    .folder-stage .folder-cn{font-size:11.5px;right:24px;bottom:19px;letter-spacing:.16em}
+    .folder-stage .folder-front{padding:20px 24px}
+    .folder-stage .folder-index{font-size:9px}
+    .folder-stage .tab{font-size:8px;letter-spacing:.12em}
   }
 
   @media(prefers-reduced-motion:reduce){
@@ -128,6 +132,7 @@
   .view.open{transform:translateY(0);}
   .view .v-top{
     display:flex;justify-content:space-between;align-items:center;
+    position:sticky;top:0;z-index:30;background:#faf7f8;
     padding:26px 48px;
     font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--ink-soft);
   }
@@ -215,7 +220,7 @@
   .cp-stage{
     position:relative;
     display:flex;
-    justify-content:center;
+    justify-content:flex-start;
     align-items:center;
     gap:clamp(40px,6vw,110px);
     width:100%;
@@ -234,6 +239,9 @@
     transform-origin:center center;
     -webkit-tap-highlight-color:transparent;
   }
+  .cp-stage>*:first-child{margin-top:auto;}
+  .cp-stage>*:last-child{margin-bottom:auto;}
+
   .cp-stage:has(.cp-archive:hover) .cp-archive:not(:hover){
     transform:scale(.96);
   }
@@ -414,6 +422,9 @@
     display:flex;align-items:center;justify-content:center;
     font-size:11px;letter-spacing:.16em;text-align:center;line-height:1.6;
   }
+  .cp-photo .cp-photo-inner img{
+    width:100%;height:100%;object-fit:cover;display:block;
+  }
 
   /* 色卡 */
   .cp-swatches{
@@ -478,11 +489,13 @@
   @media(max-width:860px){
     .grid{grid-template-columns:1fr 1fr;}
     .hero h1{font-size:64px;}
-    .cp-stage{flex-direction:column;align-items:center;gap:70px;}
-    .cp-archive{width:min(320px,80vw);height:min(470px,120vw);}
-    .cp-note{width:44%;height:32%;bottom:10%;}
-    .cp-photo{width:42%;height:30%;bottom:10%;}
+    .cp-stage{flex-direction:column;align-items:center;gap:56px;flex:0 0 auto;height:auto;}
+    .cp-archive{width:min(330px,84vw);height:auto;aspect-ratio:400/540;flex:0 0 auto;}
+    .cp-note{width:46%;height:auto;min-height:26%;bottom:9%;}
+    .cp-photo{width:40%;height:24%;bottom:9%;padding:8px 8px 22px;}
     .cp-title p{letter-spacing:.18em;}
+    .view .v-top{padding:22px 20px;font-size:9.5px;letter-spacing:.14em;}
+    .view .v-top .back,.view .v-top>span{white-space:nowrap;}
   }
 </style>
 </head>
@@ -649,7 +662,7 @@
               </div>
             </div>
           </div>
-          <div class="cp-photo"><div class="cp-photo-inner">PRODUCT<br>IMAGE</div></div>
+          <div class="cp-photo"><div class="cp-photo-inner"><img src="assets/img/case/p2-photo.webp" alt="伊芙妃产品组合"></div></div>
         </div>
       </div>
       <div class="cp-hint">Select a project</div>

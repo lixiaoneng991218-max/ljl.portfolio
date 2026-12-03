@@ -46,7 +46,7 @@ window.CASE_DATA = {
           type: "overview",
           name: "项目概述",
           kicker: "01 / PROJECT NOTES",
-          shot: { src: "assets/img/case/home-overview.jpg", cap: "小红书企业号主页 · @灵灵招" },
+          shot: { src: "assets/img/case/home-overview.webp", cap: "小红书企业号主页 · @灵灵招" },
           blocks: [
             {
               h: "项目背景",
@@ -101,22 +101,22 @@ window.CASE_DATA = {
             {
               no: "01",
               h: "选题策划与内容管理",
-              img: "assets/img/case/tiku-sheet.jpg",
+              img: "assets/img/case/tiku-sheet.webp",
               cap: "灵灵招小红书选题库 · 选题与脚本排期",
               t: "通过调研同行账号、行业关键词及客户需求，建立并持续更新内容选题库。将选题按行业知识、产品服务、客户痛点、业务场景等方向进行分类，并结合行业热点及笔记数据反馈，调整后续选题与内容规划。"
             },
             {
               no: "02",
               h: "广告投放与优化",
-              img: "assets/img/case/juguang-summary.png",
-              imgFull: "assets/img/case/juguang-summary.png",
+              img: "assets/img/case/juguang-summary.webp",
+              imgFull: "assets/img/case/juguang-summary.webp",
               cap: "小红书聚光后台 · 月度投放数据",
               t: "独立负责小红书聚光广告账户搭建、投放计划设置、关键词筛选、投放定向及日常盯盘等工作。\n结合企业服务类业务特点，以关键词投放为主，优先选择业务相关性高、客户需求明确的搜索关键词，并结合广告消耗、点击率、咨询进线量及销售端反馈，持续优化投放策略与内容素材。"
             },
             {
               no: "03",
               h: "客户线索管理与反馈",
-              img: "assets/img/case/leads-sheet.jpg",
+              img: "assets/img/case/leads-sheet.webp",
               cap: "客户线索登记表 · 线索承接与跟进",
               t: "通过评论区互动及私信沟通，引导有需求的客户留资，并登记客户所属行业、业务需求等信息。每周与销售团队复盘线索有效性、客户跟进情况及未能转化的原因，结合实际获客反馈优化内容选题与投放关键词。"
             }
@@ -141,9 +141,9 @@ window.CASE_DATA = {
             { h: "引流引导", t: "在评论区设置置顶文案，与评论互动，引导用户到私信窗口咨询，并引导留资，进而完成[[从内容到获客的闭环]]。" }
           ],
           shots: [
-            { src: "assets/img/case/pop-cover.jpg", label: "封面" },
-            { src: "assets/img/case/pop-body.jpg", label: "正文" },
-            { src: "assets/img/case/pop-comment.jpg", label: "评论区" }
+            { src: "assets/img/case/pop-cover.webp", label: "封面" },
+            { src: "assets/img/case/pop-body.webp", label: "正文" },
+            { src: "assets/img/case/pop-comment.webp", label: "评论区" }
           ]
         },
 
@@ -155,11 +155,11 @@ window.CASE_DATA = {
           kicker: "05 / PROJECT NOTES",
           title: "优质笔记展示",
           notes: [
-            { src: "assets/img/case/note-1.jpg", tag: "知识科普", t: "通过通俗易懂的语言解释灵活用工相关概念，降低专业业务的理解门槛，帮助用户快速了解服务内容。" },
-            { src: "assets/img/case/note-2.jpg", tag: "客户痛点", t: "从企业财务及人事人员日常面临的对账、凭证管理等问题切入，围绕具体业务痛点介绍相应的解决方案。" },
-            { src: "assets/img/case/note-3.jpg", tag: "场景共鸣", t: "以日常用工场景为切入点，采用吐槽式标题搭配趣味表情包，增强内容的亲切感，弱化传统企业服务内容的广告感。" },
-            { src: "assets/img/case/note-4.jpg", tag: "服务价值", t: "以客户关心的实际利益为切入点，围绕合规管理、成本优化等方面介绍服务价值，帮助有相关需求的客户进一步了解业务。" },
-            { src: "assets/img/case/note-5.jpg", tag: "品牌信任", t: "从企业选择服务平台时关注的合规性、安全性及服务能力等方面出发，结合平台自身优势，为客户提供选择参考。" }
+            { src: "assets/img/case/note-1.webp", tag: "知识科普", t: "通过通俗易懂的语言解释灵活用工相关概念，降低专业业务的理解门槛，帮助用户快速了解服务内容。" },
+            { src: "assets/img/case/note-2.webp", tag: "客户痛点", t: "从企业财务及人事人员日常面临的对账、凭证管理等问题切入，围绕具体业务痛点介绍相应的解决方案。" },
+            { src: "assets/img/case/note-3.webp", tag: "场景共鸣", t: "以日常用工场景为切入点，采用吐槽式标题搭配趣味表情包，增强内容的亲切感，弱化传统企业服务内容的广告感。" },
+            { src: "assets/img/case/note-4.webp", tag: "服务价值", t: "以客户关心的实际利益为切入点，围绕合规管理、成本优化等方面介绍服务价值，帮助有相关需求的客户进一步了解业务。" },
+            { src: "assets/img/case/note-5.webp", tag: "品牌信任", t: "从企业选择服务平台时关注的合规性、安全性及服务能力等方面出发，结合平台自身优势，为客户提供选择参考。" }
           ]
         },
 
@@ -255,7 +255,7 @@ window.CASE_DATA = {
           { k: "0→1", v: "品牌建设" }
         ],
         photo: "PRODUCT IMAGE",
-        photoSrc: ""
+        photoSrc: "assets/img/case/p2-photo.webp"
       },
 
       /* 本阶段内容待补充，占位状态，不虚构 */
@@ -272,14 +272,14 @@ window.CASE_DATA = {
 
           /* 品牌信息 */
           brand: {
-            logo: "assets/img/case/p2-logo.png",
+            logo: "assets/img/case/p2-logo.webp",
             name: "伊芙妃 Yrfevces",
             desc: "面向东南亚市场的美妆品牌"
           },
 
           /* 品牌视觉宣传图 */
           visual: {
-            src: "assets/img/case/p2-brand-visual.jpg",
+            src: "assets/img/case/p2-brand-visual.webp",
             cap: "品牌视觉宣传物料 / Brand Visual"
           },
 
@@ -369,14 +369,14 @@ window.CASE_DATA = {
             countUnit: "款产品",
             sub: "8 款美妆产品开发成果",
             items: [
-              { cn: "长效防晒气垫", en: "Long-lasting Cushion", sku: 5, src: "assets/img/case/p2-p01.jpg" },
-              { cn: "慕斯柔雾唇泥", en: "Mousse Soft Lip Mud", sku: 4, src: "assets/img/case/p2-p02.jpg" },
-              { cn: "防水极细眼线液笔", en: "Waterproof Ultra-Fine Eyeliner Pen", sku: 1, src: "assets/img/case/p2-p03.jpg" },
-              { cn: "全效黄油腮红膏", en: "All-in-one Butter Blush", sku: 3, src: "assets/img/case/p2-p04.jpg" },
-              { cn: "控油柔焦粉饼", en: "Oil-control Blurring Face Powder", sku: 2, src: "assets/img/case/p2-p05.jpg" },
-              { cn: "椰子油滋养卸妆膏", en: "Coconut Oil Nourishing Cleansing Balm", sku: 1, src: "assets/img/case/p2-p06.jpg" },
-              { cn: "持久锁色水光唇釉", en: "Long-lasting Color-locking Lip Glaze", sku: 5, src: "assets/img/case/p2-p07.jpg" },
-              { cn: "四色修容盘", en: "Four-color Contouring Palette", sku: 1, src: "assets/img/case/p2-p08.jpg" }
+              { cn: "长效防晒气垫", en: "Long-lasting Cushion", sku: 5, src: "assets/img/case/p2-p01.webp" },
+              { cn: "慕斯柔雾唇泥", en: "Mousse Soft Lip Mud", sku: 4, src: "assets/img/case/p2-p02.webp" },
+              { cn: "防水极细眼线液笔", en: "Waterproof Ultra-Fine Eyeliner Pen", sku: 1, src: "assets/img/case/p2-p03.webp" },
+              { cn: "全效黄油腮红膏", en: "All-in-one Butter Blush", sku: 3, src: "assets/img/case/p2-p04.webp" },
+              { cn: "控油柔焦粉饼", en: "Oil-control Blurring Face Powder", sku: 2, src: "assets/img/case/p2-p05.webp" },
+              { cn: "椰子油滋养卸妆膏", en: "Coconut Oil Nourishing Cleansing Balm", sku: 1, src: "assets/img/case/p2-p06.webp" },
+              { cn: "持久锁色水光唇釉", en: "Long-lasting Color-locking Lip Glaze", sku: 5, src: "assets/img/case/p2-p07.webp" },
+              { cn: "四色修容盘", en: "Four-color Contouring Palette", sku: 1, src: "assets/img/case/p2-p08.webp" }
             ]
           },
 
@@ -388,10 +388,10 @@ window.CASE_DATA = {
               h: "市场及竞品调研",
               desc: "结合第三方数据工具、平台官方报告及行业研究资料，多维度开展越南美妆市场调研。通过知虾数据进行站点分析、品类热搜词分析及竞品研究；结合 Shopee、TikTok Shop 官方发布的市场及行业报告，以及第三方行业报告与白皮书，分析当地市场趋势、消费者需求及竞争格局，为产品选品、定位及开发方向提供参考。",
               shots: [
-                { src: "assets/img/case/p2-research-1.png", cap: "市场调研资料归档" },
-                { src: "assets/img/case/p2-research-2.png", cap: "代表性市场调研资料" },
-                { src: "assets/img/case/p2-research-3.png", cap: "美妆品牌竞品分析" },
-                { src: "assets/img/case/p2-research-4.png", cap: "越南市场热搜词分析" }
+                { src: "assets/img/case/p2-research-1.webp", cap: "市场调研资料归档" },
+                { src: "assets/img/case/p2-research-2.webp", cap: "代表性市场调研资料" },
+                { src: "assets/img/case/p2-research-3.webp", cap: "美妆品牌竞品分析" },
+                { src: "assets/img/case/p2-research-4.webp", cap: "越南市场热搜词分析" }
               ]
             },
             {
@@ -400,9 +400,9 @@ window.CASE_DATA = {
               desc: "在项目初期缺乏既有产品测试流程及评估标准的情况下，自主梳理不同美妆品类的测试需求，制定涵盖料体与包材的产品测试表，明确测试项目、测试方法、判断标准及评分机制。通过样品筛选、实际试色与试用开展产品评估，为料体调整、色号筛选及产品确认提供参考。",
               cols: 3,
               shots: [
-                { src: "assets/img/case/p2-lab-1.jpg", cap: "料体样品筛选" },
-                { src: "assets/img/case/p2-lab-2.jpg", cap: "料体试色与效果测试" },
-                { src: "assets/img/case/p2-lab-3.png", cap: "自主制定的产品测试表模板" }
+                { src: "assets/img/case/p2-lab-1.webp", cap: "料体样品筛选" },
+                { src: "assets/img/case/p2-lab-2.webp", cap: "料体试色与效果测试" },
+                { src: "assets/img/case/p2-lab-3.webp", cap: "自主制定的产品测试表模板" }
               ]
             },
             {
@@ -413,10 +413,10 @@ window.CASE_DATA = {
               steps: true,
               square: true,
               shots: [
-                { src: "assets/img/case/p2-pack-1b.jpg", cap: "包材选型与筛选" },
-                { src: "assets/img/case/p2-pack-2b.png", cap: "包装设计与工艺标注" },
-                { src: "assets/img/case/p2-pack-3b.jpg", cap: "包材及彩盒打样" },
-                { src: "assets/img/case/p2-pack-4.jpg", cap: "最终成品展示" }
+                { src: "assets/img/case/p2-pack-1b.webp", cap: "包材选型与筛选" },
+                { src: "assets/img/case/p2-pack-2b.webp", cap: "包装设计与工艺标注" },
+                { src: "assets/img/case/p2-pack-3b.webp", cap: "包材及彩盒打样" },
+                { src: "assets/img/case/p2-pack-4.webp", cap: "最终成品展示" }
               ]
             }
           ]
@@ -441,8 +441,8 @@ window.CASE_DATA = {
             },
             shotsTitle: "SOP建设成果",
             shots: [
-              { src: "assets/img/case/p2-sop-1.jpg", cap: "SOP体系及流程资料归档" },
-              { src: "assets/img/case/p2-sop-2.png", cap: "跨境物流操作手册（缩略预览）" }
+              { src: "assets/img/case/p2-sop-1.webp", cap: "SOP体系及流程资料归档" },
+              { src: "assets/img/case/p2-sop-2.webp", cap: "跨境物流操作手册（缩略预览）" }
             ],
             note: "涉及企业内部业务信息，仅展示资料目录及文档缩略预览。"
           },
@@ -497,7 +497,7 @@ window.CASE_DATA = {
             desc: "结合产品基础信息、消费者需求及竞品视觉案例，梳理产品核心卖点，确定商品主图及详情页的内容结构与视觉方向，并对接外部设计师完成商品营销视觉落地。",
             caseLabel: "案例展示：以长效防晒气垫为例",
             cols: ["01 产品资料整理", "02 核心卖点提炼", "03 卖点视觉化呈现"],
-            doc: { src: "assets/img/case/p2-mk-doc.png", cap: "产品基础资料（脱敏展示）" },
+            doc: { src: "assets/img/case/p2-mk-doc.webp", cap: "产品基础资料（脱敏展示）" },
             points: [
               { h: "日常防晒", t: "底妆与防晒二合一，SPF25 PA+++ 抵御 UVA/UVB；质地轻薄，兼顾遮瑕与持久持妆。" },
               { h: "自然遮瑕", t: "细腻粉体修饰瑕疵与毛孔，使用前后对比呈现均匀自然的底妆与提亮效果。" },
@@ -505,10 +505,10 @@ window.CASE_DATA = {
               { h: "多色号选择", t: "5 个色号覆盖冷暖调，适配不同肤色与底妆需求。" }
             ],
             shots: [
-              { src: "assets/img/case/p2-mk-1.jpg" },
-              { src: "assets/img/case/p2-mk-2.jpg" },
-              { src: "assets/img/case/p2-mk-3.jpg" },
-              { src: "assets/img/case/p2-mk-4.jpg" }
+              { src: "assets/img/case/p2-mk-1.webp" },
+              { src: "assets/img/case/p2-mk-2.webp" },
+              { src: "assets/img/case/p2-mk-3.webp" },
+              { src: "assets/img/case/p2-mk-4.webp" }
             ],
             note: "原始产品资料已进行脱敏处理，核心卖点为基于产品资料的复盘提炼。商品视觉由外部设计师执行，本人参与内容策划、视觉方向确定及设计对接。"
           }

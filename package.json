@@ -12,5 +12,13 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lixiaoneng991218-max/ljl.portfolio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lixiaoneng991218-max/ljl.portfolio/issues"
+  },
+  "homepage": "https://github.com/lixiaoneng991218-max/ljl.portfolio#readme"
 }

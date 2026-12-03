@@ -4,6 +4,7 @@ node_modules/
 # 项目内部数据与工具产物（不公开）
 .workbuddy/
 folder-transfer/
+assets/_original/
 
 # 系统与编辑器杂项
 .DS_Store
